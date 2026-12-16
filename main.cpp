@@ -4,7 +4,7 @@ using namespace std;
 
 class marks_validation{
     public:
-    vector<char>v;
+    vector<int>v;
     void enter_marks(){
         int n;
         cout<<"No of students";
