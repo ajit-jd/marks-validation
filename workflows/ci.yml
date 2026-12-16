@@ -20,7 +20,7 @@ jobs:
         sudo apt-get install -y g++
 
     - name: Compile
-      run: g++ -std=c++17 -Wall -Wextra -O2 mains.cpp -o main
+      run: g++ -std=c++17 -Wall -Wextra -O2 main.cpp -o main
 
     - name: Run
       run: ./main
