@@ -11,7 +11,7 @@ class marks_validation{
         cin>>n;
         v.resize(n);
         for(int i=0; i<n; i++){
-            int d;
+            char d;
             cout<<"Enter marks of sudent : "<<i+1<<" ";
             cin>>d;    
             v.push_back(d);
