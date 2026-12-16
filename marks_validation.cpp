@@ -20,7 +20,7 @@ class marks_validation{
 
     void examination_approval(){
         cout<<endl;
-        cout<<"Examination approves "<<endl;
+        cout<<"Examination approvesal data "<<endl;
     }
 
     void grade_calculation(){
