@@ -14,7 +14,7 @@ class marks_validation{
             int d;
             cout<<"Enter marks of sudent : "<<i+1<<" ";
             cin>>d;    
-            v.push_back(d);
+            v.pus_back(d);
         }
     }
 
