@@ -7,7 +7,7 @@ class marks_validation{
     vector<int>v;
     void enter_marks(){
         int n;
-        cout<<"No of students";
+        cout<<"No of students data";
         cin>>n;
         v.resize(n);
         for(int i=0; i<n; i++){
